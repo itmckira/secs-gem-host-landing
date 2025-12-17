@@ -1,0 +1,247 @@
+{
+  "brand": "SECS/GEM for Smart Fab",
+  "brandSub": "Host / MES / EAP Enablement",
+  "title": "Why SECS/GEM (Host / MES / EAP View)",
+  "subtitle": "From Equipment Connectivity to Manufacturing Decisions: Build Real-time Visibility, Control, and Traceability for Host / MES / EAP with SECS/GEM.",
+  "ctaPrimary": "View Host Implementation Roadmap",
+  "ctaSecondary": "Schedule Fab Assessment",
+  "badge": "Smart Fab • Governance • Automation • Traceability",
+  "nav": {
+    "advantages": "Advantages",
+    "kpi": "KPI Mapping",
+    "minimum": "Minimum Requirements",
+    "compare": "Standard Comparison",
+    "roadmap": "Implementation Roadmap",
+    "faq": "FAQ"
+  },
+  "kpis": {
+    "mttr": {
+      "label": "MTTR",
+      "value": "Reduced (Alarm Automation)"
+    },
+    "oee": {
+      "label": "OEE",
+      "value": "Improved (Status Visibility)"
+    },
+    "downtime": {
+      "label": "Downtime",
+      "value": "Shortened (Real-time Events)"
+    },
+    "trace": {
+      "label": "Traceability",
+      "value": "Event / Batch / Equipment Correlation"
+    }
+  },
+  "panel": {
+    "title": "Host Closed-Loop: Event → Rules → Control → Feedback",
+    "equipment": "Equipment",
+    "equipmentSub": "Events / Alarms / Data",
+    "secsGem": "SECS/GEM",
+    "secsGemSub": "HSMS + E5 + E30",
+    "host": "Host (EAP/MES)",
+    "hostSub": "Rules / Orchestration",
+    "dataPlatform": "Data Platform",
+    "dataPlatformSub": "OEE / SPC / Trace / Audit",
+    "decision": "Decision",
+    "decisionSub": "Dispatch / Hold / Notify",
+    "control": "Control",
+    "controlSub": "Remote Command / EC",
+    "footer": "* Factory Value: Transform equipment signals into governed data and actionable decisions."
+  },
+  "advantages": {
+    "title": "Core Factory-Side Advantages",
+    "subtitle": "It's not just about \"connectivity\", but \"governance, quantification, and closed-loop control\".",
+    "items": [
+      {
+        "title": "Comprehensive Equipment Status Visibility (Host Perspective)",
+        "desc": "Through GEM state models and event reporting, the Host can monitor equipment status in real-time—standby/production/abnormal—supporting OEE and production line monitoring."
+      },
+      {
+        "title": "Centralized Alarm Management, Reduced MTTR",
+        "desc": "Equipment alarms are reported via GEM standards, enabling the Host to centrally display, classify, correlate events, and trigger dispatch and SOPs."
+      },
+      {
+        "title": "Automated Process Data Collection for Quality & Audit",
+        "desc": "Key process parameters and events are automatically uploaded during production, forming a traceable batch and equipment data chain."
+      },
+      {
+        "title": "Remote Control & Parameter Governance",
+        "desc": "The Host can issue remote controls and parameter settings based on rules, reducing human operation variance and enhancing process consistency."
+      },
+      {
+        "title": "Support for EAP / MES Automated Decision-Making",
+        "desc": "SECS/GEM becomes the standard interface between equipment and EAP / MES, supporting rule-based or AI-driven manufacturing decisions."
+      }
+    ]
+  },
+  "hostKpi": {
+    "title": "(A) Host KPI Mapping Table",
+    "subtitle": "Map GEM functions directly to factory KPIs: OEE / MTTR / Downtime / Yield & Audit.",
+    "headers": {
+      "feature": "Feature",
+      "gem": "GEM/SECS",
+      "impact": "Impact KPI",
+      "benefit": "Benefit"
+    },
+    "items": [
+      {
+        "feature": "Equipment State Model",
+        "gem": "Equipment Status / Control State",
+        "impact": "OEE",
+        "benefit": "Real-time tracking of Run / Idle / Down, reducing manual judgment"
+      },
+      {
+        "feature": "Alarm Management",
+        "gem": "Alarm Set / Clear",
+        "impact": "MTTR",
+        "benefit": "Immediate abnormal notification, fast location and dispatch"
+      },
+      {
+        "feature": "Event Report",
+        "gem": "Collection Event + Report",
+        "impact": "Downtime",
+        "benefit": "Event-driven analysis, shorter problem backtracking time"
+      },
+      {
+        "feature": "Process Data Collection",
+        "gem": "SV / DV / Trace",
+        "impact": "Yield / Audit",
+        "benefit": "Complete process data chain, supporting quality analysis"
+      },
+      {
+        "feature": "Remote Command",
+        "gem": "Remote Control",
+        "impact": "Human Error",
+        "benefit": "Standardized operations, avoiding manual errors"
+      }
+    ]
+  },
+  "minimum": {
+    "title": "(B) Host-Side GEM Minimum Requirements",
+    "subtitle": "Factories can use this as a PoC or requirements checklist when onboarding new equipment.",
+    "items": [
+      {
+        "category": "Connectivity",
+        "items": [
+          "Stable HSMS connection",
+          "Control State management (Offline / Online / Local / Remote)"
+        ]
+      },
+      {
+        "category": "Visibility",
+        "items": [
+          "Equipment Status",
+          "Collection Event + Report"
+        ]
+      },
+      {
+        "category": "Alarm",
+        "items": [
+          "Alarm Set / Clear",
+          "Alarm ID / Text / Severity"
+        ]
+      },
+      {
+        "category": "Data",
+        "items": [
+          "Clear SV / DV definition",
+          "Configurable Trace data"
+        ]
+      },
+      {
+        "category": "Control",
+        "items": [
+          "Remote Command",
+          "Equipment Constant (EC)"
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "title": "(C) SECS/GEM vs. Vendor API",
+    "subtitle": "Standard Interface vs. Custom: Which gives factories control and long-term maintainability?",
+    "headers": {
+      "topic": "Topic",
+      "secsGem": "SECS/GEM",
+      "customApi": "Vendor API"
+    },
+    "items": [
+      {
+        "topic": "Communication Standard",
+        "secsGem": "SEMI International Standard",
+        "customApi": "Vendor-defined"
+      },
+      {
+        "topic": "Cross-Equipment Integration",
+        "secsGem": "Reusable, Governable",
+        "customApi": "Requires rewrite per equipment"
+      },
+      {
+        "topic": "Host Scalability",
+        "secsGem": "Easy EAP / MES integration",
+        "customApi": "Strong vendor dependency"
+      },
+      {
+        "topic": "Long-term Maintenance",
+        "secsGem": "Traceable standard docs",
+        "customApi": "High version change risk"
+      },
+      {
+        "topic": "Factory Control",
+        "secsGem": "Factory-side",
+        "customApi": "Vendor-side"
+      }
+    ]
+  },
+  "roadmap": {
+    "title": "(D) Factory-Side SECS/GEM Implementation Roadmap",
+    "subtitle": "Three phases: Connectivity → Governance → Automation, each with measurable KPI improvements.",
+    "phases": [
+      {
+        "phase": "Phase 1｜Equipment Visibility",
+        "items": [
+          "Equipment connectivity & control authority",
+          "Status / Alarm reporting",
+          "Basic events & reports"
+        ]
+      },
+      {
+        "phase": "Phase 2｜Data & Alarm Governance",
+        "items": [
+          "SV / DV / EC standardization",
+          "Alarm classification & SOP",
+          "OEE / Dashboard integration"
+        ]
+      },
+      {
+        "phase": "Phase 3｜EAP Automation",
+        "items": [
+          "Remote Command",
+          "Recipe / Program management",
+          "Rule / AI-driven decision"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ (Host / MES / EAP Perspective)",
+    "items": [
+      {
+        "q": "What's the greatest value of SECS/GEM for MES / EAP?",
+        "a": "It provides a standard, governable equipment interface, enabling MES / EAP to monitor status, events, and data in real-time, and make automated decisions."
+      },
+      {
+        "q": "Do all equipment need to be onboarded at once?",
+        "a": "No. Usually start with critical processes or bottleneck equipment, then gradually expand to the entire line or factory."
+      },
+      {
+        "q": "We already have vendor APIs, do we still need SECS/GEM?",
+        "a": "Common factory practice: SECS/GEM as the governable main channel; vendor API as supplement. Core data/alarms/controls should still go through the standard interface to reduce long-term risks."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start Evaluating Factory-Side SECS/GEM Implementation",
+    "desc": "Whether you're implementing MES / EAP, or part of the factory automation team, we welcome you to discuss SECS/GEM implementation strategies and technical support tailored to your factory."
+  }
+}

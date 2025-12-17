@@ -1,0 +1,247 @@
+{
+  "brand": "SECS/GEM for Smart Fab",
+  "brandSub": "Host / MES / EAP Enablement",
+  "title": "製造業導入 SECS/GEM 的優勢（Host / MES / EAP 視角）",
+  "subtitle": "從設備連線到製造決策：以 SECS/GEM 建立 Host / MES / EAP 的即時可視、可控、可追溯能力。",
+  "ctaPrimary": "查看 Host 導入藍圖",
+  "ctaSecondary": "安排 Fab 導入評估",
+  "badge": "Smart Fab • Governance • Automation • Traceability",
+  "nav": {
+    "advantages": "優勢",
+    "kpi": "KPI 對照",
+    "minimum": "最小功能",
+    "compare": "標準比較",
+    "roadmap": "導入路線",
+    "faq": "FAQ"
+  },
+  "kpis": {
+    "mttr": {
+      "label": "MTTR",
+      "value": "下降（告警自動化）"
+    },
+    "oee": {
+      "label": "OEE",
+      "value": "提升（狀態可視化）"
+    },
+    "downtime": {
+      "label": "停機時間",
+      "value": "縮短（即時事件）"
+    },
+    "trace": {
+      "label": "追溯效率",
+      "value": "事件 / 批次 / 設備關聯"
+    }
+  },
+  "panel": {
+    "title": "Host 端閉環：事件 → 規則 → 控制 → 回饋",
+    "equipment": "Equipment",
+    "equipmentSub": "Events / Alarms / Data",
+    "secsGem": "SECS/GEM",
+    "secsGemSub": "HSMS + E5 + E30",
+    "host": "Host (EAP/MES)",
+    "hostSub": "Rules / Orchestration",
+    "dataPlatform": "Data Platform",
+    "dataPlatformSub": "OEE / SPC / Trace / Audit",
+    "decision": "Decision",
+    "decisionSub": "Dispatch / Hold / Notify",
+    "control": "Control",
+    "controlSub": "Remote Command / EC",
+    "footer": "* 工廠端價值：把設備訊號變成可治理的資料與可執行的決策。"
+  },
+  "advantages": {
+    "title": "工廠端核心優勢",
+    "subtitle": "重點不是「能連」，而是「能治理、能量化、能閉環」。",
+    "items": [
+      {
+        "title": "設備狀態全面可視化（Host 視角）",
+        "desc": "透過 GEM 狀態模型與事件回報，Host 可即時掌握設備狀態、待機/生產/異常，支援 OEE 與產線監控。"
+      },
+      {
+        "title": "告警集中管理，縮短 MTTR",
+        "desc": "設備告警透過 GEM 標準回報，Host 可集中顯示、分類、關聯事件並觸發派工與 SOP。"
+      },
+      {
+        "title": "製程資料自動收集，支援品質與稽核",
+        "desc": "關鍵製程參數與事件隨製程自動上拋，形成可追溯的批次與設備資料鏈。"
+      },
+      {
+        "title": "遠端控制與參數治理",
+        "desc": "Host 可依規則下達遠端控制與參數設定，降低人為操作差異，強化製程一致性。"
+      },
+      {
+        "title": "支援 EAP / MES 自動決策",
+        "desc": "SECS/GEM 成為設備與 EAP / MES 間的標準介面，支援 rule-based 或 AI-driven 的製造決策。"
+      }
+    ]
+  },
+  "hostKpi": {
+    "title": "（A）Host KPI 對照表",
+    "subtitle": "把 GEM 功能直接對應到工廠 KPI：OEE / MTTR / 停機時間 / 良率與稽核。",
+    "headers": {
+      "feature": "Feature",
+      "gem": "GEM/SECS",
+      "impact": "Impact KPI",
+      "benefit": "Benefit"
+    },
+    "items": [
+      {
+        "feature": "Equipment State Model",
+        "gem": "Equipment Status / Control State",
+        "impact": "OEE",
+        "benefit": "即時掌握 Run / Idle / Down，減少人工判斷"
+      },
+      {
+        "feature": "Alarm Management",
+        "gem": "Alarm Set / Clear",
+        "impact": "MTTR",
+        "benefit": "異常即時通知，快速定位與派工"
+      },
+      {
+        "feature": "Event Report",
+        "gem": "Collection Event + Report",
+        "impact": "停機時間",
+        "benefit": "事件驅動分析，縮短問題回溯時間"
+      },
+      {
+        "feature": "Process Data Collection",
+        "gem": "SV / DV / Trace",
+        "impact": "良率 / 稽核",
+        "benefit": "完整製程資料鏈，支援品質分析"
+      },
+      {
+        "feature": "Remote Command",
+        "gem": "Remote Control",
+        "impact": "人為失誤",
+        "benefit": "標準化操作，避免手動誤操作"
+      }
+    ]
+  },
+  "minimum": {
+    "title": "（B）Host 端 GEM 最小功能要求",
+    "subtitle": "工廠可用此作為 PoC 或新設備導入時的需求確認。",
+    "items": [
+      {
+        "category": "Connectivity",
+        "items": [
+          "HSMS 連線穩定",
+          "Control State 可控（Offline / Online / Local / Remote）"
+        ]
+      },
+      {
+        "category": "Visibility",
+        "items": [
+          "Equipment Status",
+          "Collection Event + Report"
+        ]
+      },
+      {
+        "category": "Alarm",
+        "items": [
+          "Alarm Set / Clear",
+          "Alarm ID / Text / Severity"
+        ]
+      },
+      {
+        "category": "Data",
+        "items": [
+          "SV / DV 定義清楚",
+          "Trace 資料可設定"
+        ]
+      },
+      {
+        "category": "Control",
+        "items": [
+          "Remote Command",
+          "Equipment Constant (EC)"
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "title": "（C）SECS/GEM vs. 設備商 API",
+    "subtitle": "標準介面 vs. 自定義：何者能讓工廠掌握主導權與長期可維運性？",
+    "headers": {
+      "topic": "Topic",
+      "secsGem": "SECS/GEM",
+      "customApi": "設備商 API"
+    },
+    "items": [
+      {
+        "topic": "通訊標準",
+        "secsGem": "SEMI 國際標準",
+        "customApi": "設備商自定義"
+      },
+      {
+        "topic": "跨設備整合",
+        "secsGem": "可複用、可治理",
+        "customApi": "每台設備都要重寫"
+      },
+      {
+        "topic": "Host 擴充性",
+        "secsGem": "EAP / MES 易整合",
+        "customApi": "強烈依賴設備商"
+      },
+      {
+        "topic": "長期維運",
+        "secsGem": "標準文件可追溯",
+        "customApi": "版本變動風險高"
+      },
+      {
+        "topic": "工廠主導權",
+        "secsGem": "在工廠端",
+        "customApi": "在設備商端"
+      }
+    ]
+  },
+  "roadmap": {
+    "title": "（D）工廠端 SECS/GEM 導入路線",
+    "subtitle": "分三階段：連線 → 治理 → 自動化，每一階段都有具體可驗證的 KPI 提升。",
+    "phases": [
+      {
+        "phase": "Phase 1｜設備可視化",
+        "items": [
+          "設備連線與控制權",
+          "狀態 / 告警回報",
+          "基本事件與報表"
+        ]
+      },
+      {
+        "phase": "Phase 2｜資料與告警治理",
+        "items": [
+          "SV / DV / EC 規格化",
+          "告警分類與 SOP",
+          "OEE / 看板整合"
+        ]
+      },
+      {
+        "phase": "Phase 3｜EAP 自動化",
+        "items": [
+          "Remote Command",
+          "Recipe / Program 管理",
+          "Rule / AI 驅動決策"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ（Host / MES / EAP 視角）",
+    "items": [
+      {
+        "q": "SECS/GEM 對 MES / EAP 的最大價值是什麼？",
+        "a": "提供一個標準、可治理的設備介面，讓 MES / EAP 能即時掌握狀態、事件與資料，並進行自動化決策。"
+      },
+      {
+        "q": "是否所有設備都要一次導入？",
+        "a": "不需要。通常從關鍵製程或瓶頸設備開始，逐步擴展到整線或整廠。"
+      },
+      {
+        "q": "我們已經有設備商 API，還需要 SECS/GEM 嗎？",
+        "a": "工廠端常見做法是：SECS/GEM 作為可治理的主通道；設備商 API 作為補充。核心資料/告警/控制仍建議走標準介面，降低長期風險。"
+      }
+    ]
+  },
+  "cta": {
+    "title": "開始評估工廠端 SECS/GEM 導入",
+    "desc": "無論您是 MES / EAP 導入方，或是工廠自動化團隊，都歡迎與我們聯繫，討論適合貴廠的 SECS/GEM 導入策略與技術支援。"
+  }
+}

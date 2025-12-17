@@ -277,7 +277,7 @@ const yearRange = computed(() => {
 
       <footer class="footer">
         <div class="footer-left">
-          <div class="footer-title">SECS/GEM Host-side Landing</div>
+          <div class="footer-title">itmc SECS/GEM Host-side Landing</div>
           <div class="footer-sub">
             Built for Fab/Factory Host (MES/EAP) messaging & governance narrative.
           </div>
